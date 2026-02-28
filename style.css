@@ -1,0 +1,18 @@
+<style>
+#MobileMoneyfields,#cardfields{
+    width: 50px;
+    margin: 20px auto;
+    text-align: right;
+    border: 20px;
+    border-radius: 10px;
+    box-shadow: inset;
+}
+.container{
+    width: 50px;
+    margin: 0 auto;
+    text-align: center;
+}
+</style>
+
+
+
